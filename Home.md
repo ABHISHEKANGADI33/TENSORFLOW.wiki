@@ -22,5 +22,6 @@ plt.xlabel('Input Values')
 plt.ylabel('Loss')
 plt.title('L1 and L2 Loss')
 plt.show()
-isrc<"github.com/ABHISHEKANGADI33/TENSORFLOW/assets/105427401/5b15f0f4-9a30-4972-9117-ee2444972020">
-![Image Alt Text](https://github.com/ABHISHEKANGADI33/TENSORFLOW/raw/main/assets/105427401/5b15f0f4-9a30-4972-9117-ee2444972020.png)
+![download](https://github.com/ABHISHEKANGADI33/TENSORFLOW/assets/105427401/211181f2-cb94-4814-99ff-faef1940e3a6)
+
+![download](https://github.com/ABHISHEKANGADI33/TENSORFLOW/assets/105427401/7dd8c91b-67a7-4dd1-a2f0-0f003e2e72ed)
